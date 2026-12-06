@@ -36,7 +36,7 @@ friendly message instead of crashing.
 
 ## Links
 GitHub: https://github.com/erumghulamhussain786-coder/Sahulat_Hackathon
-Live dashboard: (add your Streamlit link here)
+Live dashboard: (https://sahulat-payments-cleaning-rkmkrhuqemayh3ubagdwce.streamlit.app/)
 
 ## AI tools declaration
 I used Claude (AI assistant) for guidance and code help.
